@@ -14,12 +14,6 @@ Developed a YOLOv8x model with ultralytics to identify potential terrorists by c
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
 
-[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/detect-terrorists.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/detect-terrorists/watchers/?WT.mc_id=academic-105485-koreyst)
-[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/detect-terrorists.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/detect-terrorists/network/?WT.mc_id=academic-105485-koreyst)
-[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/detect-terrorists.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/detect-terrorists/stargazers/?WT.mc_id=academic-105485-koreyst)
-
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh, AI Engineer, [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
